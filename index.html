@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Overlay Three Pages Interactive Top</title>
+<style>
+  html, body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	overflow: hidden;
+	position: relative;
+  }
+  iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	border: none;
+  }
+  /* Middle page semi-transparent but not interactive */
+  #middlePage {
+	pointer-events: none; /* clicks pass through to top */
+	opacity: 0.6;
+  }
+  /* Top page fully interactive */
+  #topPage {
+	opacity: 0.7; /* fully visible or adjust as needed */
+	pointer-events: auto; /* allow mouse interactions */
+  }
+</style>
+</head>
+<body>
+
+<!-- Bottom page -->
+<iframe src="index4.html" id="bottomPage"></iframe>
+
+<!-- Middle page -->
+<iframe src="index2.html" id="middlePage"></iframe>
+
+<!-- Top page (interactive) -->
+<iframe src="index3.html" id="topPage"></iframe>
+
+</body>
+</html>
